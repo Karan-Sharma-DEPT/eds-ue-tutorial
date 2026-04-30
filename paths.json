@@ -1,8 +1,8 @@
 {
   "mappings": [
-    "/content/karan-universal-editor-site/:/"
+    "/content/karan-ue-site/:/"
   ],
   "includes": [
-    "/content/karan-universal-editor-site/"
+    "/content/karan-ue-site/"
   ]
 }
