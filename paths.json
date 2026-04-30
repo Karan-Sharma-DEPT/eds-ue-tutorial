@@ -1,8 +1,8 @@
 {
   "mappings": [
-    "/content/aem-boilerplate/:/"
+    "/content/karan-universal-editor-site/:/"
   ],
   "includes": [
-    "/content/aem-boilerplate/"
+    "/content/karan-universal-editor-site/"
   ]
 }
